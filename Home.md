@@ -1,26 +1,38 @@
-Scheduler-App
-An Android application designed to help users organize daily tasks, track habits, and manage their time.
+Scheduler App
 
-Project Overview
+Module 8 Final Project
 
-Scheduler is an Android application designed to help users organize their daily activities, manage tasks, and develop better time-management habits. The goal of this application is to provide a simple interface where users can keep track of their responsibilities without unnecessary complexity.
+I. Project Description
 
-Planned Features
+Scheduler is an Android application designed to help users organize daily tasks, set reminders, and track their progress.
 
-Daily Tasks: Create, organize, and complete daily tasks. Habit Tracking: Monitor daily habits and progress. Focus Timer: Set a countdown timer to concentrate on specific activities. Progress Tracking: Review completed tasks and daily accomplishments. Reminders: Receive optional notifications for upcoming tasks.
+II. Problem Addressed
 
-Application Design
+The application helps users manage their daily responsibilities and remember important activities through a simple interface.
 
-The application will focus on simplicity, accessibility, and ease of navigation. User information will be stored locally on the device.
+III. Platform
 
-Module 5 Project Update
+The application was developed in Android Studio using Java and XML.
 
-The Scheduler application has progressed from the initial design stage to a working Android application developed using Java and XML. The main changes include implementing the home screen, task creation, due-date selection, task completion checkboxes, and a progress bar. Future development will focus on permanent task storage, reminders, and additional features.
+IV. Front End and Back End
 
-Version Changelog
+XML was used to design the interface, while Java was used to develop the application logic. Task information is stored locally using SharedPreferences, and reminders are managed through Android's built in alarm services.
 
-Previous Updates: Created the original project outline, planned the application features, and designed the wireframes.
+V. Functionality
 
-Current Updates: Developed the application using Java and XML, implemented task creation, navigation, due-date selection, and progress tracking.
+1.Task creation and due date selection.
 
-Future Updates: Add permanent task storage, reminder notifications, a focus timer, and additional testing before final submission.
+2.Optional audible reminders.
+
+3.Task completion and progress tracking.
+
+4.Permanent local task storage.
+
+VI. Application Design
+
+The application consists of two screens: the main screen and the Add Task screen. The original wireframes are available in the GitHub repository.
+
+VII. Final Development Status
+
+The issues identified during Module 5 regarding task storage and reminders were addressed during Module 8.
+
